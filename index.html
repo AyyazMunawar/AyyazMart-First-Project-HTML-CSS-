@@ -60,85 +60,254 @@
             </div>
         </div>
     </header>
-    <div class="hero-section">
-        <div class="hero-mess">
-            <p>Welcome to AyyazMart! You are one step away from getting your favorite products at the best prices.
-            <a href="#">click here to start shopping!</a>
-            </p>
-        </div>
-    </div>
-    <div class="shop-section">
-        <div class="box1 box">
-            <div class="box-content">
-                <h2> Earbuds </h2>
-                <div class="box-image" style="background-image: url('Earbuds.png');"></div>
-                <a href="#">See more</a>
+    <main>
+        <section class="hero-section">
+            <div class="hero-overlay">
+                <p class="hero-kicker">New season, smarter gear</p>
+                <h1>Upgrade your desk, your audio, and your everyday carry.</h1>
+                <p class="hero-copy">AyyazMart brings together practical gadgets and sharp deals in one place.</p>
+                <div class="hero-actions">
+                    <a class="hero-btn hero-btn-primary" href="#products">Shop featured products</a>
+                    <a class="hero-btn hero-btn-secondary" href="#categories">Browse categories</a>
+                </div>
             </div>
-        </div>
-        <div class="box2 box">
-            <div class="box-content">
-                <h2> Gaming Headset </h2>
-                <div class="box-image" style="background-image: url('Gaming.jpg');"></div>
-                <a href="#">See more</a>
+            <div class="hero-mess">
+                <p>Welcome to AyyazMart! You are one step away from getting your favorite products at the best prices.
+                <a href="#products">click here to start shopping!</a>
+                </p>
             </div>
-        </div>
-        <div class="box3 box">
-            <div class="box-content">
-                <h2> Gaming Keyboard </h2>
-                <div class="box-image" style="background-image: url('Keyboard.jpg');"></div>
-                <a href="#">See more</a>
+        </section>
+
+        <section class="trust-strip" id="categories">
+            <div class="trust-item">
+                <strong>Free delivery</strong>
+                <span>On orders over Rs. 4,999</span>
             </div>
-        </div>
-        <div class="box4 box">
-            <div class="box-content">
-                <h2> Smart Watches </h2>
-                <div class="box-image" style="background-image: url('Watch.png');"></div>
-                <a href="#">See more</a>
+            <div class="trust-item">
+                <strong>Easy returns</strong>
+                <span>7-day return policy</span>
             </div>
-        </div>
-        <div class="box5 box">
-            <div class="box-content">
-                <h2> Headphones </h2>
-                <div class="box-image" style="background-image: url('Headphone.png');"></div>
-                <a href="#">See more</a>
+            <div class="trust-item">
+                <strong>Secure checkout</strong>
+                <span>Fast and safe payment</span>
             </div>
+        </section>
+
+        <section class="section-intro">
+            <p class="section-eyebrow">Featured Categories</p>
+            <h2>Simple, focused shopping for your next upgrade</h2>
+            <p>Use this area to guide visitors toward the products they care about most.</p>
+        </section>
+
+        <div class="category-grid">
+            <article class="category-card">
+                <p>Audio</p>
+                <h3>Earbuds & headphones</h3>
+            </article>
+            <article class="category-card">
+                <p>Desk setup</p>
+                <h3>Keyboards, mice, and stands</h3>
+            </article>
+            <article class="category-card">
+                <p>Daily carry</p>
+                <h3>Power banks and smart accessories</h3>
+            </article>
+            <article class="category-card">
+                <p>Wearables</p>
+                <h3>Smart watches for everyday use</h3>
+            </article>
         </div>
-        <div class="box6 box">
-            <div class="box-content">
-                <h2> Gaming Mouse </h2>
-                <div class="box-image" style="background-image: url('Mouse.png');"></div>
-                <a href="#">See more</a>
+
+        <section class="featured-products" id="products">
+            <div class="section-intro">
+                <p class="section-eyebrow">Featured Products</p>
+                <h2>Best picks for your setup</h2>
+                <p>Each card now includes pricing, ratings, and action buttons so the layout feels like a real storefront.</p>
             </div>
-        </div>
-        <div class="box7 box">
-            <div class="box-content">
-                <h2> Phone Stand </h2>
-                <div class="box-image" style="background-image: url('Phonestand.png');"></div>
-                <a href="#">See more</a>
+
+            <div class="shop-section">
+                <article class="box box1">
+                    <div class="box-content">
+                        <p class="product-tag">Audio</p>
+                        <h2>Earbuds</h2>
+                        <div class="box-image" style="background-image: url('Earbuds.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>4.8</span></div>
+                            <span class="product-price">Rs. 4,999</span>
+                        </div>
+                        <p class="product-note">Compact wireless earbuds for daily listening and calls.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box2">
+                    <div class="box-content">
+                        <p class="product-tag">Gaming</p>
+                        <h2>Gaming Headset</h2>
+                        <div class="box-image" style="background-image: url('Gaming.jpg');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>5.0</span></div>
+                            <span class="product-price">Rs. 7,499</span>
+                        </div>
+                        <p class="product-note">Crisp sound and a comfortable fit for longer sessions.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box3">
+                    <div class="box-content">
+                        <p class="product-tag">Desk setup</p>
+                        <h2>Gaming Keyboard</h2>
+                        <div class="box-image" style="background-image: url('Keyboard.jpg');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>4.7</span></div>
+                            <span class="product-price">Rs. 6,299</span>
+                        </div>
+                        <p class="product-note">Responsive keys with a clean look for work and play.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box4">
+                    <div class="box-content">
+                        <p class="product-tag">Wearables</p>
+                        <h2>Smart Watches</h2>
+                        <div class="box-image" style="background-image: url('Watch.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>4.6</span></div>
+                            <span class="product-price">Rs. 9,999</span>
+                        </div>
+                        <p class="product-note">Track time, fitness, and notifications in one device.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box5">
+                    <div class="box-content">
+                        <p class="product-tag">Audio</p>
+                        <h2>Headphones</h2>
+                        <div class="box-image" style="background-image: url('Headphone.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>4.3</span></div>
+                            <span class="product-price">Rs. 5,799</span>
+                        </div>
+                        <p class="product-note">Balanced sound and a lightweight design for comfort.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box6">
+                    <div class="box-content">
+                        <p class="product-tag">Gaming</p>
+                        <h2>Gaming Mouse</h2>
+                        <div class="box-image" style="background-image: url('Mouse.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>4.9</span></div>
+                            <span class="product-price">Rs. 3,499</span>
+                        </div>
+                        <p class="product-note">Precise control with an ergonomic grip for long use.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box7">
+                    <div class="box-content">
+                        <p class="product-tag">Accessories</p>
+                        <h2>Phone Stand</h2>
+                        <div class="box-image" style="background-image: url('Phonestand.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>4.1</span></div>
+                            <span class="product-price">Rs. 1,299</span>
+                        </div>
+                        <p class="product-note">A compact stand that keeps your desk neat and tidy.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box8">
+                    <div class="box-content">
+                        <p class="product-tag">Power</p>
+                        <h2>Power Bank</h2>
+                        <div class="box-image" style="background-image: url('Powerbank.webp');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>4.7</span></div>
+                            <span class="product-price">Rs. 6,899</span>
+                        </div>
+                        <p class="product-note">Reliable backup power for travel, work, and long days.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box9">
+                    <div class="box-content">
+                        <p class="product-tag">Audio</p>
+                        <h2>Speaker</h2>
+                        <div class="box-image" style="background-image: url('Speaker.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>4.4</span></div>
+                            <span class="product-price">Rs. 8,199</span>
+                        </div>
+                        <p class="product-note">Small footprint, loud output, and easy Bluetooth pairing.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
+
+                <article class="box box10">
+                    <div class="box-content">
+                        <p class="product-tag">Accessories</p>
+                        <h2>USB</h2>
+                        <div class="box-image" style="background-image: url('USB.png');"></div>
+                        <div class="product-meta">
+                            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>4.2</span></div>
+                            <span class="product-price">Rs. 899</span>
+                        </div>
+                        <p class="product-note">A simple, useful accessory for quick data transfer.</p>
+                        <div class="product-actions">
+                            <a class="btn btn-primary" href="#">Add to cart</a>
+                            <a class="btn btn-secondary" href="#">Buy now</a>
+                        </div>
+                        <a class="product-link" href="#">See details</a>
+                    </div>
+                </article>
             </div>
-        </div>
-        <div class="box8 box">
-            <div class="box-content">
-                <h2> Power Bank </h2>
-                <div class="box-image" style="background-image: url('Powerbank.webp');"></div>
-                <a href="#">See more</a>
-            </div>
-        </div>
-        <div class="box9 box">
-            <div class="box-content">
-                <h2> Speaker </h2>
-                <div class="box-image" style="background-image: url('Speaker.png');"></div>
-                <a href="#">See more</a>
-            </div>
-        </div>
-        <div class="box10 box">
-            <div class="box-content">
-                <h2> USB </h2>
-                <div class="box-image" style="background-image: url('USB.png');"></div>
-                <a href="#">See more</a>
-            </div>
-        </div>
-    </div>
+        </section>
+    </main>
     <footer>
         <div class="foot-panel1">
             Back to top
@@ -175,7 +344,7 @@
         </div>
     </footer>
     <footer class="foot-bottom">
-        <p>&copy; 2026 AyyazMart.com. Built by Ayyaz for practice.</p>
+        <p>&copy; 2026 AyyazMart.com. Built by Ayyaz.</p>
     </footer>
 </body>
 </html>
