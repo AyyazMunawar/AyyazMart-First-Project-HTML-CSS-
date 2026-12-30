@@ -5,11 +5,8 @@ My first web project: a static e-commerce storefront homepage for a gadget store
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Live Demo:** https://ayyaz-mart.vercel.app
 
-## Screenshot
 
-![Live demo screenshot](https://image.thum.io/get/width/1200/https://ayyaz-mart.vercel.app/)
 
 ## Features
 
